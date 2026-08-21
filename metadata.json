@@ -1,0 +1,6 @@
+{
+  "name": "KeyFlow",
+  "description": "Production-quality typing practice and speed test platform. Practice, type, and improve with real-time analytics, curriculum lessons, interactive keyboard, and weak-key drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
